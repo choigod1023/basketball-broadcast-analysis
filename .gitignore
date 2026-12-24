@@ -1,0 +1,15 @@
+# 중계 장면, 공식 기록, 모델 가중치는 올리지 않는다
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.webm
+*.pdf
+*.csv
+*.pt
+*.pkl
+refs/*.json
+data/
+__pycache__/
+.venv/
+node_modules/
